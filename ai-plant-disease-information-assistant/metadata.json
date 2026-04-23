@@ -1,0 +1,6 @@
+{
+  "name": "AI Plant Disease Information Assistant",
+  "description": "An AI-powered assistant to identify plant diseases and provide treatment suggestions using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
